@@ -1,0 +1,13 @@
+{
+  "name": "match-my-bills",
+  "version": "1.0.0",
+  "description": "Receipt-to-transaction matching agent powered by a local Ollama LLM",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "xlsx": "^0.18.5"
+  }
+}
